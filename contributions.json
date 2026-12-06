@@ -9,7 +9,11 @@
     "summary": "Two reusable Lean lemmas package the Sterbenz subtraction argument. Independent VPS replay completed; nine declaration axiom audits and three research-to-integration correspondence proofs passed. Upstream review remains separate.",
     "source": "https://rlt-fro.now/RLT-FP-001/",
     "code": "https://github.com/thinkthoughts/FloatSpec",
-    "pr": "https://github.com/Beneficial-AI-Foundation/FloatSpec/pull/10"
+    "pr": "https://github.com/Beneficial-AI-Foundation/FloatSpec/pull/10",
+    "article": {
+      "title": "What Is FloatSpec to Lean and RLT?",
+      "url": "https://www.linkedin.com/pulse/what-floatspec-lean-rlt-dan-hawkley-ytqqc"
+    }
   },
   {
     "id": "c-worthy",
