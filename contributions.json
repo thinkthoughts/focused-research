@@ -1,0 +1,58 @@
+[
+  {
+    "id": "floatspec",
+    "title": "FloatSpec",
+    "subject": "Numerical mathematics",
+    "date": "2026-12-06",
+    "headline": "Exact subtraction and operand accuracy",
+    "status": "PR submitted · #10",
+    "summary": "Two reusable Lean lemmas package the Sterbenz subtraction argument. Independent VPS replay completed; nine declaration axiom audits and three research-to-integration correspondence proofs passed. Upstream review remains separate.",
+    "source": "https://rlt-fro.now/RLT-FP-001/",
+    "code": "https://github.com/thinkthoughts/FloatSpec",
+    "pr": "https://github.com/Beneficial-AI-Foundation/FloatSpec/pull/10"
+  },
+  {
+    "id": "c-worthy",
+    "title": "[C]Worthy",
+    "subject": "Ocean carbon science",
+    "date": "2026-12-04",
+    "headline": "Numerical stability and scientific software",
+    "status": "14 PRs submitted as of December 4",
+    "summary": "Independent contributions across C-Star, ROMS-Tools and UCLA-ROMS. The linked register records individual review states, numerical evidence and unresolved scientific benchmarks.",
+    "source": "https://carbondioxide.now/cworthy/",
+    "code": "https://github.com/thinkthoughts/roms-tools"
+  },
+  {
+    "id": "scb",
+    "title": "Scientific Correctness Benchmark",
+    "subject": "Scientific software",
+    "date": "2026-12-04",
+    "headline": "Offline scoring and regression verification",
+    "status": "Operator replay recorded",
+    "summary": "A focused correction to stub scoring. 60/60 tests reported; same-environment artifact identity passed, cross-environment byte identity failed. No model-performance claim.",
+    "source": "https://rlt-fro.now/RLT-SCB-002/",
+    "code": "https://github.com/thinkthoughts/scientific-correctness-benchmark"
+  },
+  {
+    "id": "qeclean",
+    "title": "QECLean",
+    "subject": "Quantum error correction",
+    "date": null,
+    "headline": "Finite binary-algebra verification",
+    "status": "Scoped research results",
+    "summary": "Independent research on cycle enumeration, boundary witnesses and logical-weight bounds in the 90-qubit base complex. Full Bravyi360 distance verification remains separate.",
+    "source": "https://rlt-fro.now/QECLean/",
+    "code": "https://github.com/thinkthoughts/bb-distance-lean"
+  },
+  {
+    "id": "lean-fro",
+    "title": "Lean and formal verification",
+    "subject": "Mathematical infrastructure",
+    "date": null,
+    "headline": "Kernel checking and statement fidelity",
+    "status": "Independent research · no affiliation implied",
+    "summary": "Research on Lean proof validation, reproducible declarations and the distinction between formal mathematics and empirical correspondence.",
+    "source": "https://rlt-fro.now/RLT-LEAN-001/",
+    "code": "https://github.com/thinkthoughts/rlt"
+  }
+]
