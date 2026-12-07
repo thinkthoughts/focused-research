@@ -3,3 +3,6 @@
 /* Numbered badge collection */
 .badge{display:block;width:var(--badge-size,112px);height:var(--badge-size,112px);aspect-ratio:1/1;border-radius:50%;object-fit:cover;border:1px solid var(--pink-soft)}
 .badge-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:1.5rem;align-items:start}.badge-item{margin:0;text-align:center}.badge-item .badge{margin:0 auto .5rem}.badge-item figcaption{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}.badge-item[hidden]{display:none}
+
+/* Shared research identity */
+.brand{display:inline-flex;align-items:center;gap:.65rem;min-width:0}.brand-badge{--badge-size:40px;flex:0 0 40px;border:0}.brand span{overflow-wrap:anywhere}header nav{align-items:center}@media(max-width:480px){.brand-badge{--badge-size:34px;flex-basis:34px}}
