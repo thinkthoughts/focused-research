@@ -1,0 +1,1 @@
+(() => {const empty=document.getElementById("badge-empty");for(const img of document.querySelectorAll(".badge-item img")){const show=()=>{if(img.naturalWidth>0){img.closest("figure").hidden=false;empty.hidden=true}};img.addEventListener("load",show);if(img.complete)show()}})();

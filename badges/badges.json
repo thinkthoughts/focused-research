@@ -1,0 +1,22 @@
+[
+  {
+    "id": "A00",
+    "alt": "Rabbit sitting among fallen leaves",
+    "provenance": "User-supplied image"
+  },
+  {
+    "id": "A01",
+    "alt": "Portrait with white hair and a mustache",
+    "provenance": "User-supplied image"
+  },
+  {
+    "id": "A02",
+    "alt": "Red stop sign",
+    "provenance": "User-supplied image"
+  },
+  {
+    "id": "R00",
+    "alt": "Focused Research circular rabbit emblem",
+    "provenance": "AI-generated design based on A00"
+  }
+]

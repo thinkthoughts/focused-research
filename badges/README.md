@@ -1,0 +1,3 @@
+# Badges
+
+Square PNG originals: A00–A99, R00–R99, or any uppercase letter followed by two digits. The shared CSS renders them as circles without altering originals. Run `python3 scripts/update-badges.py` from the repository root after adding or removing PNGs, then commit the updated manifest and gallery. The initial manifest reserves four IDs for supplied assets awaiting upload. Missing assets are hidden on the gallery. User-supplied images have unspecified original licensing unless separately documented; the repository's MIT license is for original website code and documentation, not third-party images. R00 is AI-generated from the supplied rabbit image.
