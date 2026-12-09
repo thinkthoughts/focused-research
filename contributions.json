@@ -1,5 +1,53 @@
 [
   {
+    "id": "marqov",
+    "title": "Marqov",
+    "subject": "Quantum software",
+    "date": "2026-12-09",
+    "headline": "Zero-width circuit specification and correction",
+    "status": "PR submitted · #337",
+    "summary": "Baseline and candidate each passed 10,800 differential comparisons and 93 acceptance conditions; 46 artifacts sealed on VPS. Candidate tests passed; integration CI and raw evidence publication pending.",
+    "source": "https://rlt-fro.now/RLT-MARQOV-001/",
+    "code": "https://github.com/thinkthoughts/marqov-sdk",
+    "pr": "https://github.com/marqov-dev/marqov-sdk/pull/337"
+  },
+  {
+    "id": "attest",
+    "title": "Attest",
+    "subject": "Formal verification infrastructure",
+    "date": "2026-12-09",
+    "headline": "Declaration-specific axiom report validation",
+    "status": "Merged · #4",
+    "summary": "Maintainer reviewed and tested locally; GitHub confirms merge. Candidate 36/36 comparative checks, 105 verdict regressions and 44 mutants killed. Independent merged-revision replay pending.",
+    "source": "https://github.com/thinkthoughts/attest.ai/blob/2b7db6d428ca11f14a7de33192744d080f794bb4/research/RLT-ATTEST-001/ASSESSMENT-001C.md",
+    "code": "https://github.com/thinkthoughts/attest.ai",
+    "pr": "https://github.com/vibhavjoshi123/attest.ai/pull/4"
+  },
+  {
+    "id": "yolofs",
+    "title": "YoloFS",
+    "subject": "Systems software",
+    "date": "2026-12-09",
+    "headline": "Kernel bookkeeping verification",
+    "status": "PR submitted · #6",
+    "summary": "Pinned source assessment and kernel module build; proposed staging file-descriptor count correction. No module load or runtime validation.",
+    "source": "https://github.com/YoloFS/YoloFS/pull/6",
+    "code": "https://github.com/thinkthoughts/YoloFS",
+    "pr": "https://github.com/YoloFS/YoloFS/pull/6"
+  },
+  {
+    "id": "dm3",
+    "title": "DM3-lab",
+    "subject": "Mathematical certification",
+    "date": "2026-12-09",
+    "headline": "Reciprocal verification and R10 report validation",
+    "status": "PR submitted · #42",
+    "summary": "17 regression tests and 15/15 comparative cases. Euler1747 second referee independence gate blocked; no new verdict.",
+    "source": "https://github.com/thinkthoughts/DM3-lab/blob/b6e4046e6563e25fb44ee955a81ea63162350fe0/research/RLT-CERT-001/ASSESSMENT-001H.md",
+    "code": "https://github.com/thinkthoughts/DM3-lab",
+    "pr": "https://github.com/TOTOGT/DM3-lab/pull/42"
+  },
+  {
     "id": "floatspec",
     "title": "FloatSpec",
     "subject": "Numerical mathematics",
@@ -19,10 +67,10 @@
     "id": "c-worthy",
     "title": "[C]Worthy",
     "subject": "Ocean carbon science",
-    "date": "2026-12-04",
+    "date": "2026-12-09",
     "headline": "Numerical stability and scientific software",
-    "status": "14 PRs submitted as of December 4",
-    "summary": "Independent contributions across C-Star, ROMS-Tools and UCLA-ROMS. The linked register records individual review states, numerical evidence and unresolved scientific benchmarks.",
+    "status": "14 PRs submitted · #744 merged",
+    "summary": "ROMS-Tools #744 merged; exact merged-revision replay recorded (26 eager and 26 Dask passes). Remaining PR review and physical validation separate.",
     "source": "https://carbondioxide.now/cworthy/",
     "code": "https://github.com/thinkthoughts/roms-tools"
   },
