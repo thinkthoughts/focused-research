@@ -1,5 +1,17 @@
 [
   {
+    "id": "lanyon",
+    "title": "Lanyon AI — CompressibleEuler",
+    "subject": "Scientific computing and formal verification",
+    "date": "2026-12-10",
+    "headline": "Euler models: formal theorems, source correspondence and admissibility",
+    "status": "Upstream issue #5 open · 001A VPS PASS · 001B/001C VPS pending",
+    "summary": "Independent replay of 156 upstream Lean theorems, 32 additional 001A declarations, a six-model expression checker covering 496 positions, and 18 generated Lean validity predicates. Published expression comparisons show zero mismatches; outstanding numerical and physical correspondence are recorded separately.",
+    "source": "https://rlt-fro.now/RLT-LANYON-001/",
+    "code": "https://github.com/thinkthoughts/CompressibleEuler/tree/2b7d23d/rlt-lanyon",
+    "issue": "https://github.com/lanyonai/CompressibleEuler/issues/5"
+  },
+  {
     "id": "marqov",
     "title": "Marqov",
     "subject": "Quantum software",
