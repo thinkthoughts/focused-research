@@ -4,11 +4,11 @@
     "title": "Lanyon AI — CompressibleEuler",
     "subject": "Scientific computing and formal verification",
     "date": "2026-12-10",
-    "headline": "Euler source correspondence and arbitrary-direction hyperbolicity",
-    "status": "001A–001E independent VPS replay PASS · upstream issue #5 open",
-    "summary": "Five independently replayed stages: 392 Lean correspondence theorems in 001B, generated validity predicates in 001C, 211 mathematical theorems in 001D, and 203 additional theorems establishing arbitrary-direction hyperbolicity in 001E. Degenerate eigenspaces, IEEE-754 and physical validation remain open.",
+    "headline": "Euler hyperbolicity and degenerate Jordan structure",
+    "status": "001A–001F independent VPS replay PASS · upstream issue #5 open",
+    "summary": "Six independently replayed stages: 392 source-correspondence Lean theorems in 001B; coordinate and arbitrary-direction hyperbolicity results in 001D/E; and 184 new 001F theorems establishing degenerate Jordan structure and zero-density boundaries. 598 mathematical theorem audits across 001D–F; 1D degeneration, IEEE-754 and physical validation remain open.",
     "source": "https://rlt-fro.now/RLT-LANYON-001/",
-    "code": "https://github.com/thinkthoughts/CompressibleEuler/tree/e9c3502/rlt-lanyon",
+    "code": "https://github.com/thinkthoughts/CompressibleEuler/tree/520486a/rlt-lanyon",
     "issue": "https://github.com/lanyonai/CompressibleEuler/issues/5"
   },
   {
