@@ -4,11 +4,11 @@
     "title": "Lanyon AI — CompressibleEuler",
     "subject": "Scientific computing and formal verification",
     "date": "2026-12-10",
-    "headline": "Euler models: formal theorems, source correspondence and admissibility",
-    "status": "Upstream issue #5 open · 001A VPS PASS · 001B/001C VPS pending",
-    "summary": "Independent replay of 156 upstream Lean theorems, 32 additional 001A declarations, a six-model expression checker covering 496 positions, and 18 generated Lean validity predicates. Published expression comparisons show zero mismatches; outstanding numerical and physical correspondence are recorded separately.",
+    "headline": "Euler source correspondence and multidimensional hyperbolicity",
+    "status": "001A–001D independent VPS replay PASS · upstream issue #5 open",
+    "summary": "Four independent VPS stage replays passed. 001B includes 392 Racket→Lean correspondence equalities; 001C generates 18 validity predicates; 001D checks 211 theorems, closes five previous mathematical obligations, and proves ten additional coordinate derivatives. Arbitrary-direction, IEEE-754 and physical validation questions remain open.",
     "source": "https://rlt-fro.now/RLT-LANYON-001/",
-    "code": "https://github.com/thinkthoughts/CompressibleEuler/tree/2b7d23d/rlt-lanyon",
+    "code": "https://github.com/thinkthoughts/CompressibleEuler/tree/0f96e71/rlt-lanyon",
     "issue": "https://github.com/lanyonai/CompressibleEuler/issues/5"
   },
   {
