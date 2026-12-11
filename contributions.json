@@ -4,11 +4,11 @@
     "title": "Lanyon AI — CompressibleEuler",
     "subject": "Scientific computing and formal verification",
     "date": "2026-12-10",
-    "headline": "Euler source correspondence and multidimensional hyperbolicity",
-    "status": "001A–001D independent VPS replay PASS · upstream issue #5 open",
-    "summary": "Four independent VPS stage replays passed. 001B includes 392 Racket→Lean correspondence equalities; 001C generates 18 validity predicates; 001D checks 211 theorems, closes five previous mathematical obligations, and proves ten additional coordinate derivatives. Arbitrary-direction, IEEE-754 and physical validation questions remain open.",
+    "headline": "Euler source correspondence and arbitrary-direction hyperbolicity",
+    "status": "001A–001E independent VPS replay PASS · upstream issue #5 open",
+    "summary": "Five independently replayed stages: 392 Lean correspondence theorems in 001B, generated validity predicates in 001C, 211 mathematical theorems in 001D, and 203 additional theorems establishing arbitrary-direction hyperbolicity in 001E. Degenerate eigenspaces, IEEE-754 and physical validation remain open.",
     "source": "https://rlt-fro.now/RLT-LANYON-001/",
-    "code": "https://github.com/thinkthoughts/CompressibleEuler/tree/0f96e71/rlt-lanyon",
+    "code": "https://github.com/thinkthoughts/CompressibleEuler/tree/e9c3502/rlt-lanyon",
     "issue": "https://github.com/lanyonai/CompressibleEuler/issues/5"
   },
   {
