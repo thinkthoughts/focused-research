@@ -1,0 +1,1 @@
+const q=document.getElementById("search");q.addEventListener("input",()=>{let count=0;for(const a of document.querySelectorAll("[data-search]")){a.hidden=!a.dataset.search.includes(q.value.trim().toLowerCase());if(!a.hidden)count++;}document.getElementById("empty").hidden=count!==0;});

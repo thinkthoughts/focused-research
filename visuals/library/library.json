@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "VIS-001",
+      "title": "Symmetric splitting and numerical convergence",
+      "path": "/library/numerical-convergence/",
+      "research": "RLT-GI-001",
+      "status": "Independent scalar model; numerical replay observed; package dispatch not yet tested",
+      "tags": [
+        "numerical analysis",
+        "integration",
+        "splitting"
+      ]
+    }
+  ]
+}
