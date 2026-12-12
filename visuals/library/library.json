@@ -6,11 +6,24 @@
       "title": "Symmetric splitting and numerical convergence",
       "path": "/library/numerical-convergence/",
       "research": "RLT-GI-001",
-      "status": "Independent scalar model; numerical replay observed; package dispatch not yet tested",
+      "status": "Independent scalar model; package-specific follow-up in RLT-GI-002",
       "tags": [
         "numerical analysis",
         "integration",
         "splitting"
+      ]
+    },
+    {
+      "id": "VIS-002",
+      "title": "Bures–Wasserstein stability",
+      "path": "/library/bures-wasserstein-stability/",
+      "research": "RLT-GI-003",
+      "status": "Reference vector tests independently passed; browser interface pending live check",
+      "tags": [
+        "numerical analysis",
+        "stability",
+        "reproducibility",
+        "geometry"
       ]
     }
   ]
