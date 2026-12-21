@@ -1,5 +1,27 @@
 [
   {
+    "id": "rlt-oxi-001-integration",
+    "title": "RLT-RV / OxiLean / Nanoda",
+    "subject": "Verification engineering",
+    "date": "2026-12-20",
+    "headline": "RLT-OXI-001 — Independent same-export backend comparison",
+    "status": "Independent VPS acceptance · bounded registered corpus",
+    "summary": "SDK-004C: 28/28 stages, 46/46 procedure controls. O1/F01: 46/46 controls, 11/11 mutants detected. O2: 22/22 stages, 45+42 controls, 318 sealed files; 263 records per engine over 15 exports. Ten primary execution-error rows retained; zero kernel disagreements in either matrix. Patched Nanoda sensitivity is not upstream acceptance.",
+    "source": "https://formalize.now/oxilean/#rlt-oxi-001-o2",
+    "code": "https://github.com/thinkthoughts/rlt-rv/blob/5b8a95e3541be478cee18e3a52305681daa41641/docs/RLT-OXI-001-O2-ACCEPTANCE.md"
+  },
+  {
+    "id": "rlt-kf-001c",
+    "title": "John Holder — Normal Form",
+    "subject": "Mathematical formalization",
+    "date": "2026-12-20",
+    "headline": "Derivatives and optimal envelope",
+    "status": "001C independent VPS PASS · author reading accepted · machine RV INCOMPLETE",
+    "summary": "57 registered Lean statements; 26/26 independent VPS stages and 62/62 published checksums. Eight of nine mandatory machine RV obligations verified; separate external audit registered, not rerun by RLT.",
+    "source": "https://rlt-fro.now/RLT-KF-001/",
+    "code": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/4fb4059d841d407cb30bd7236c014f88cf1580a2/rlt-kf-001c/REPORT.md"
+  },
+  {
     "id": "lanyon",
     "title": "Lanyon AI — CompressibleEuler",
     "subject": "Scientific computing and formal verification",
