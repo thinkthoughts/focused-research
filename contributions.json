@@ -1,5 +1,17 @@
 [
   {
+    "id": "rlt-tot-001",
+    "title": "Totem — Verifiable agent coordination",
+    "subject": "AI evaluation and formal verification",
+    "date": "2026-12-24",
+    "headline": "Model-independent reference scores and abstract authorization",
+    "status": "Router PR #4 open · AMAMLJ contribution prepared, not submitted",
+    "summary": "Router reference-score verification reproduced 464/466 decisions across 233 distinct encoded payloads; PR #4 is open. AMAMLJ's abstract Lean 4.21.0 model passed 13/13 obligations, 21/21 independent VPS stages and 33/33 reviewer predictions. The second contribution is prepared but not submitted pending licensing clarification. Neither result establishes production model performance or implementation correspondence.",
+    "source": "https://rlt-fro.now/RLT-TOT-001/",
+    "code": "https://github.com/thinkthoughts/amamlj/tree/rlt-tot-001c-pr",
+    "pr": "https://github.com/brandontautuan/totem-router/pull/4"
+  },
+  {
     "id": "rlt-oxi-001-integration",
     "title": "RLT-RV / OxiLean / Nanoda",
     "subject": "Verification engineering",
