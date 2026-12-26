@@ -1,5 +1,16 @@
 [
   {
+    "id": "rlt-refuto-001",
+    "title": "Refuto & Errata",
+    "subject": "Verification engineering",
+    "date": "2026-12-26",
+    "headline": "Certificate-to-claim correspondence and witness availability",
+    "status": "Scope-qualified acceptance · upstream correction confirmed · Errata release verified within one-witness scope",
+    "summary": "RLT reproduced the planted-audit baseline and confirmed the maintainer's F-009 correction (Refuto PR #7): all 23 registered altered certificates rejected at the fixed revision. Errata v1.1.0: 22 PASS, 1 BLOCKED, 0 FAIL on the VPS; 151 checksums, ten helpers, 65 specification rows, one genuine Lean witness with a 17-instance control and seven reason-specific negative tests. Historical helper provenance remains blocked; the other 64 witnesses have not been independently replayed.",
+    "source": "https://rlt-fro.now/RLT-REFUTO-001/",
+    "code": "https://github.com/thinkthoughts/Refuto/blob/bb3ab4899ab89aa8612f9a721d4f0ee5ecef81fe/research/rlt-refuto-001/PROJECT-STATUS.md"
+  },
+  {
     "id": "rlt-tot-001",
     "title": "Totem — Verifiable agent coordination",
     "subject": "AI evaluation and formal verification",
