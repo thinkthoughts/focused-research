@@ -5,8 +5,8 @@
     "subject": "Verification engineering",
     "date": "2026-12-27",
     "headline": "RLT-AVNT-001 · program verification and auditable query reporting",
-    "status": "001A–D independently accepted within registered scope · public 001B/C evidence · PR #10 open",
-    "summary": "Ayoub Issa’s avntSD enabled independent comparison of arithmetic semantics, actual SMT queries and emitted evidence. 12,482 arithmetic cases had zero disagreements; 10 registered correspondence cases covered 33 solver queries; Lean checked 31 theorems. The independently replayed 001D correction reports 33/33 queries rather than 26/33, with unchanged solver inputs and verdicts in the registered study. PR #10 is open, not merged.",
+    "status": "001A–D independently accepted within registered scope · public 001B/C evidence · PR #10 merged · post-merge replay pending",
+    "summary": "Ayoub Issa’s avntSD enabled independent comparison of arithmetic semantics, actual SMT queries and emitted evidence. 12,482 arithmetic cases had zero disagreements; 10 registered correspondence cases covered 33 solver queries; Lean checked 31 theorems. The independently replayed 001D correction reports 33/33 queries rather than 26/33, with unchanged solver inputs and verdicts in the registered study. PR #10 merged upstream December 27, 2026; post-merge execution replay pending.",
     "source": "https://rlt-fro.now/RLT-AVNT-001/",
     "code": "https://github.com/thinkthoughts/avntsd/blob/986a840e196b3607fa1e74cd65b76ae5ead84083/RLT_AVNT_001D_ACCEPTANCE_R3.md",
     "pr": "https://github.com/ayoubissa344-ship-it/avntsd/pull/10"
